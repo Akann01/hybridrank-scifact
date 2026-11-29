@@ -1,0 +1,7 @@
+beir
+rank_bm25
+faiss-cpu
+sentence-transformers
+transformers
+ir_measures
+matplotlib
